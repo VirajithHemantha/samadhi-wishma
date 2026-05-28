@@ -64,9 +64,9 @@ export const RSVPForm: React.FC = () => {
           </h2>
 
           <p className="text-stone-500/90 font-serif text-lg leading-relaxed mb-6">
-            Your presence means the world to us. Please reserve your attendance with:<br /><br />
-            <span className="font-sans font-medium tracking-wide">+601133131276 (SAPNA-WHATSAPP)</span><br />
-            <span className="font-sans font-medium tracking-wide">+601112754649 (ROSHEN-WHATSAPP)</span>
+            Your presence means the world to us. Kindly RSVP your attendance before 15th of June 2026:<br /><br />
+            <span className="font-sans font-medium tracking-wide">077 6874118 (WISHMA)</span><br />
+            <span className="font-sans font-medium tracking-wide">070 3143937 (SAMADHI)</span>
           </p>
           <div className="w-12 h-[1px] bg-brand-sakura/50 mx-auto lg:mx-0" />
         </div>
@@ -140,7 +140,7 @@ export const RSVPForm: React.FC = () => {
                 <div>
                   <label className="block text-[10px] uppercase tracking-[0.2em] font-bold text-stone-500 mb-3 ml-2">Wishes for the Couple (Optional)</label>
                   <textarea
-                    placeholder="Leave a lovely message or wish for Sapna and Roshen..."
+                    placeholder="Leave a lovely message or wish for Samadhi and Wishma..."
                     className="w-full bg-white/80 px-6 py-4 rounded-[2rem] border border-stone-200/60 focus:ring-2 focus:ring-brand-sakura/30 focus:border-brand-sakura-deep/40 outline-none transition-all duration-300 h-28 resize-none font-serif italic text-lg shadow-inner placeholder:text-stone-300"
                     value={formData.wishes}
                     onChange={(e) => setFormData({ ...formData, wishes: e.target.value })}

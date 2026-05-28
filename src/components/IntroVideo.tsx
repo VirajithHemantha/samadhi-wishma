@@ -38,7 +38,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
               transition={{ delay: 0.5, duration: 1 }}
               className="text-4xl sm:text-6xl font-display text-white mb-8 drop-shadow-2xl"
             >
-              Sapna <span className="text-brand-sakura font-light mx-2">&</span> Roshen
+              Samadhi <span className="text-brand-sakura font-light mx-2">&</span> Wishma
             </motion.h1>
             
             <motion.button

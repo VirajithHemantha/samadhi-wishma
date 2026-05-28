@@ -17,7 +17,7 @@ export default function App() {
   const [isMusicPlaying, setIsMusicPlaying] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  const weddingDate = new Date('2026-07-26T08:15:00');
+  const weddingDate = new Date('2026-07-02T09:30:00');
 
   const toggleMusic = () => {
     if (audioRef.current) {

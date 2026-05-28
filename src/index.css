@@ -7,14 +7,14 @@
   --font-display: "Cormorant Garamond", "Noto Serif Sinhalese", serif;
   --font-sinhala: "Noto Serif Sinhalese", serif;
 
-  --color-brand-pink: #fffdf9;
-  --color-brand-blush: #cd9c8b;
-  --color-brand-sakura: #fdcbb2;
-  --color-brand-sakura-deep: #8a69be;
-  --color-brand-gold: #707652;
-  --color-brand-gold-light: #8e5742;
-  --color-brand-champagne: #faf7f2;
-  --color-brand-ivory: #fffdf9;
+  --color-brand-pink: #ffffff;
+  --color-brand-blush: #FAF5EB;      /* Soft Muted Cream */
+  --color-brand-sakura: #D4AF37;     /* Bright Classic Gold */
+  --color-brand-sakura-deep: #8A6811;/* Deep Premium Gold / Bronze */
+  --color-brand-gold: #D4AF37;       /* Gold Accent */
+  --color-brand-gold-light: #C5A059; /* Muted Gold Accent */
+  --color-brand-champagne: #FAF6EE;  /* Warm Champagne Cream */
+  --color-brand-ivory: #FFFDF9;      /* Pure Ivory Cream */
 }
 
 @layer base {

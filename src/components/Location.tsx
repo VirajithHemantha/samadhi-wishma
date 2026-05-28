@@ -3,9 +3,9 @@ import { motion } from 'motion/react';
 import { MapPin, Navigation, Compass, Map } from 'lucide-react';
 
 export const Location: React.FC = () => {
-  const venueAddress = "Villa Crystal, Malabe, Sri Lanka";
-  const mapUrl = `https://maps.google.com/maps?q=Villa+Crystal+Malabe&t=&z=15&ie=UTF8&iwloc=&output=embed`;
-  const liveLocationUrl = "https://maps.app.goo.gl/VRHfbkgAoE3LUbSTA";
+  const venueAddress = "Regent Ballroom - Earl's Regent, Kandy, Sri Lanka";
+  const mapUrl = `https://maps.google.com/maps?q=Earl's+Regent+Hotel+Kandy&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+  const liveLocationUrl = "https://www.google.com/maps/search/?api=1&query=Earl%27s+Regent+Hotel+Kandy";
 
   return (
     <div className="max-w-[85rem] mx-auto px-6 relative py-12">
@@ -45,8 +45,8 @@ export const Location: React.FC = () => {
                   <MapPin className="text-brand-sakura-deep w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-2xl font-serif text-stone-800 mb-1">Villa Crystal Malabe</p>
-                  <p className="text-[11px] uppercase tracking-[0.2em] font-medium text-stone-400 leading-relaxed mb-6">Malabe, Sri Lanka</p>
+                  <p className="text-2xl font-serif text-stone-800 mb-1">Regent Ballroom - Earl's Regent</p>
+                  <p className="text-[11px] uppercase tracking-[0.2em] font-medium text-stone-400 leading-relaxed mb-6">Peradeniya Rd, Kandy, Sri Lanka</p>
 
                   <p className="text-stone-500/90 italic font-serif text-lg leading-relaxed max-w-sm mb-10 pl-4 border-l-[1.5px] border-brand-sakura/40">
                     "A serene and elegant setting where we will begin our new chapter together."
