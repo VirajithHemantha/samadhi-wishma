@@ -40,6 +40,22 @@ export const Location: React.FC = () => {
                 <span className="italic font-light text-brand-sakura-deep">Celebrate</span>
               </h2>
 
+              {/* Hotel Image */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.2 }}
+                className="my-8 overflow-hidden rounded-[1.5rem] border border-brand-sakura/30 shadow-lg relative group/hotel-img"
+              >
+                <img
+                  src="/WhatsApp Image 2026-05-30 at 03.56.47.jpeg"
+                  alt="Earl's Regent Hotel"
+                  className="w-full h-48 sm:h-56 object-cover transition-transform duration-1000 ease-out group-hover/hotel-img:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-stone-900/30 to-transparent pointer-events-none" />
+              </motion.div>
+
               <div className="flex items-start gap-5 mt-10">
                 <div className="w-12 h-12 bg-stone-50 rounded-full border border-brand-sakura/40 shadow-inner flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-500">
                   <MapPin className="text-brand-sakura-deep w-5 h-5" />

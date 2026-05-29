@@ -64,7 +64,7 @@ export const RSVPForm: React.FC = () => {
           </h2>
 
           <p className="text-stone-500/90 font-serif text-lg leading-relaxed mb-6">
-            Your presence means the world to us. Kindly RSVP your attendance before 15th of June 2026:<br /><br />
+            Your presence will make our celebration complete. Kindly RSVP your attendance before 15th of June 2026:<br /><br />
             <span className="font-sans font-medium tracking-wide">077 6874118 (WISHMA)</span><br />
             <span className="font-sans font-medium tracking-wide">070 3143937 (SAMADHI)</span>
           </p>

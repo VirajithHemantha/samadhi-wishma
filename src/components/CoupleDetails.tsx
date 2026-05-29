@@ -49,18 +49,15 @@ export const CoupleDetails: React.FC = () => {
           </div>
         </motion.div>
 
-        {/* Decorative Center (Image removed as requested) */}
-          <div className="relative w-48 h-48 sm:w-64 sm:h-64 flex items-center justify-center">
-            <div className="absolute inset-0 bg-gradient-to-b from-brand-sakura/30 to-transparent rounded-full blur-3xl opacity-40 scale-150" />
-            <motion.img 
-              src="/70.png" 
-              alt="Couple Illustration" 
-              className="relative z-10 w-full h-full object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.1)]"
-              animate={{ y: [0, -10, 0] }}
-              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            />
-            <Sparkles className="absolute top-0 right-0 w-8 h-8 text-brand-sakura-deep animate-pulse" />
+        {/* Decorative Center Divider */}
+        <div className="relative flex items-center justify-center py-4 lg:py-0">
+          <div className="absolute inset-0 bg-gradient-to-b from-brand-sakura/10 to-transparent rounded-full blur-2xl opacity-40 scale-150" />
+          <div className="flex lg:flex-col items-center gap-4 relative z-10">
+            <div className="w-16 lg:w-[1px] h-[1px] lg:h-20 bg-gradient-to-r lg:bg-gradient-to-b from-transparent to-brand-sakura-deep/40" />
+            <Heart className="w-6 h-6 text-brand-sakura-deep fill-brand-sakura/10 animate-pulse flex-shrink-0" />
+            <div className="w-16 lg:w-[1px] h-[1px] lg:h-20 bg-gradient-to-l lg:bg-gradient-to-t from-transparent to-brand-sakura-deep/40" />
           </div>
+        </div>
 
         {/* Bride Details */}
         <motion.div
