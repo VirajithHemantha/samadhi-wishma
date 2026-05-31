@@ -1,9 +1,17 @@
+const SPREADSHEET_ID = "1SDmVl3vqpi-b1oPp3WG05CoHmAakTDrmZEQZ4FaFv9g";
+
 function doPost(e) {
   try {
     const sheetName = e.parameter.sheet;
     const payload = JSON.parse(e.parameter.payload);
     
-    const doc = SpreadsheetApp.getActiveSpreadsheet();
+    let doc;
+    try {
+      doc = SpreadsheetApp.openById(SPREADSHEET_ID);
+    } catch (err) {
+      doc = SpreadsheetApp.getActiveSpreadsheet();
+    }
+    
     let sheet = doc.getSheetByName(sheetName);
     
     // Auto-create sheet if it doesn't exist

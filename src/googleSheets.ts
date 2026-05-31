@@ -2,11 +2,11 @@ type SheetName = string;
 
 type SheetPayload = Record<string, string | number>;
 
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwmoS5K-zn3KKuKSpGH9Q6zKvxxJgWZL43CDHJu4mQwC_V8bdpixFgdEKhHwpLlnNfv/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzf27EUX1cQ71-YiCYxvDpXhKjCPuaOOwmc8FvGd8SJ0Kva4Q3rqI_CQAcY3sNvJkI/exec";
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {
-    throw new Error('Missing VITE_GOOGLE_SCRIPT_URL');
+    throw new Error('Missing GOOGLE_SCRIPT_URL');
   }
 
   const body = new URLSearchParams();

@@ -18,12 +18,21 @@ export const RSVPForm: React.FC = () => {
     const guestValue = formData.guests;
 
     try {
-      await submitToGoogleSheet('RSVPs and Wishes', {
+      // 1. Submit RSVP data
+      await submitToGoogleSheet('RSVP', {
         'Full Name': formData.fullName,
         'Number of Guests': guestValue,
-        'Wishes for the Couple': formData.wishes,
         'Submitted At': new Date().toLocaleString(),
       });
+
+      // 2. Submit Wishes data if present
+      if (formData.wishes && formData.wishes.trim()) {
+        await submitToGoogleSheet('Wishes', {
+          'Full Name': formData.fullName,
+          'Wishes for the Couple': formData.wishes.trim(),
+          'Submitted At': new Date().toLocaleString(),
+        });
+      }
 
       setStatus('success');
       setFormData({ fullName: '', guests: '1', wishes: '' });
